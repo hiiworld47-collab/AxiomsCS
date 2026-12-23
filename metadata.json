@@ -1,0 +1,6 @@
+{
+  "name": "AxiomCS",
+  "description": "Modern multilingual Computer Science learning platform covering 12 core subjects from basics to advanced, with 5-language DSA code examples, PDF notes export, live Python & JavaScript playground, and an AI tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
